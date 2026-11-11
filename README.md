@@ -1,3 +1,14 @@
+> **CultureReset fork of [CopilotKit/openmuse](https://github.com/CopilotKit/openmuse).** A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.
+>
+> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+> - **Does anything run from it:** No.
+> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
+> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/CopilotKit/openmuse).
+>
+> The upstream README follows unchanged.
+
+---
+
   <div align="center">
 
 # OpenMuse
