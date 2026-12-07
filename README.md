@@ -1,11 +1,19 @@
-> **CultureReset fork of [CopilotKit/openmuse](https://github.com/CopilotKit/openmuse).** A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.
->
-> - **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
-> - **Does anything run from it:** No.
-> - **Changes:** The default branch has no CultureReset commits; it is upstream as of the last sync.
-> - **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/CopilotKit/openmuse).
->
-> The upstream README follows unchanged.
+## About this copy (CultureReset)
+
+This is CultureReset's fork of **[CopilotKit/openfuse](https://github.com/CopilotKit/openfuse)** (default branch `main`). Upstream describes itself as: A personal agent with a browser, terminal, files, and work that keeps going built with CopilotKit and AG-UI.
+
+- **Why it is here:** Saved as a reference while building NODE's agents, memory and tools.
+- **Does anything run from it:** No.
+- **Sync state:** This copy branched from upstream commit `34b15bc` (2026-09-26). Upstream `main` now has 93 commits that are not here, and this copy has 1 commit(s) that upstream does not have (checked 2026-12-07).
+- **License:** MIT, from upstream. For updates and issues, use [upstream](https://github.com/CopilotKit/openfuse).
+
+### Changes made in this fork
+
+| Commit | Date | What it does |
+|---|---|---|
+| `195c230` | 2026-11-11 | Added a short CultureReset note to the top of this README. This section replaces it. No code, config or other file was changed. |
+
+The upstream README follows unchanged.
 
 ---
 
